@@ -1,4 +1,5 @@
-
+<div align="center">
+<img alt="PaperOtter logo" width="200px" src="img/logo.png"/>
 
 **_Welcome to the PaperOtter Wiki!_**
 </div>
